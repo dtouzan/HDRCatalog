@@ -1,11 +1,12 @@
 ![CibouletteCatalogue](HDRCatalog.png?raw=true "HDRCatalog.png") 
 
 Trois catalogues disponible:
-- [ ] OBST : Objectif 85mm F/2.8, CMOS IMX477 ou IMX585
-- [ ] OBSU : Objectif 200mm F/3.5, CMOS IMX477 ou IMX585
-- [ ] OBSN : Star Analyser 200 (***différentes configurations optique***)
+- [ ] OBST : Objectif 85mm F/2.8, CMOS IMX477 ou IMX585.
+- [ ] OBSU : Objectif 200mm F/3.5, CMOS IMX477 ou IMX585.
+- [ ] OBSN : Star Analyser 200 (***différentes configurations optique***).
 
 
 Mise à jour:
+- [ ] 1.2 : Intégration des archives 2024.
 - [ ] 1.1 : Intégration des archives 2025.
 - [ ] 1.0 : Création et intégration des archives 2026.
