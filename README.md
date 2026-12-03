@@ -1,3 +1,5 @@
+![VisuelCatalogue](Visuel.png?raw=true "Visuel.png")
+
 ![CibouletteCatalogue](HDRCatalog.png?raw=true "HDRCatalog.png") 
 
 Trois catalogues disponible:
