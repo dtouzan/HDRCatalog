@@ -7,6 +7,7 @@ Trois catalogues disponible:
 
 
 Mise à jour:
+- [ ] 1.6 : Intégration des archives 2021.
 - [ ] 1.5 : Intégration des archives 2022.
 - [ ] 1.4 : Intégration des Novae, Supernovae et Variable.
 - [ ] 1.3 : Intégration des archives de spectres.
