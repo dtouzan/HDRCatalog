@@ -11,7 +11,7 @@ Mise à jour:
 - [ ] 1.7 : Intégration des archives 2020.
 - [ ] 1.6 : Intégration des archives 2021.
 - [ ] 1.5 : Intégration des archives 2022.
-- [ ] 1.4 : Intégration des Novae, Supernovae et Variable.
+- [ ] 1.4 : Intégration des Novae, Supernovae et Variables.
 - [ ] 1.3 : Intégration des archives de spectres.
 - [ ] 1.2 : Intégration des archives 2024.
 - [ ] 1.1 : Intégration des archives 2025.
