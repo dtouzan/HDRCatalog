@@ -20,4 +20,4 @@ Three catalogs available for Skychart /Cartes du ciel:
 
 ## License
 
-Under the MIT license. See the included [LICENSE.md](./LICENSE.md) file for more details.
+Under the MIT license. See the included [LICENSE.md](https://github.com/dtouzan/HDRCatalog?tab=MIT-1-ov-file) file for more details.
