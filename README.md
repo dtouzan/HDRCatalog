@@ -1,6 +1,6 @@
 ![VisuelCatalogue](Visuel.png?raw=true "Visuel.png")
 
-Astronomy packages for HDR Skychart catalog
+Astronomy catalog for Skychart CatGen
 
 [![astropy](http://img.shields.io/badge/powered%20by-AstroPy-orange.svg?style=flat)](https://www.astropy.org/) 
 [![indilib](http://img.shields.io/badge/powered%20by-Skychart/Cartes_du_ciel-blue.svg?style=flat)](https://www.ap-i.net/skychart/fr/start)
